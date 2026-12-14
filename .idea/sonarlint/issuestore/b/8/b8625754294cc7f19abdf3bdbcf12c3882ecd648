@@ -1,0 +1,50 @@
+
+{	java:S135‘"YReduce the total number of break and continue statements in this loop to use at most one.(¿÷û©üÿÿÿÿ8¢ğÌÍô1
+{	java:S135‚"YReduce the total number of break and continue statements in this loop to use at most one.(×»®Øúÿÿÿÿ8£ğÌÍô1
+v	java:S135¹"YReduce the total number of break and continue statements in this loop to use at most one.(§¦ÿó8£ğÌÍô1
+v	java:S135‘	"YReduce the total number of break and continue statements in this loop to use at most one.(Ñ—Õ§8£ğÌÍô1
+e
+java:S2259›"GA "NullPointerException" could be thrown; "fieldCell" is nullable here.(Ÿƒ×µ8Îã÷Ùú1
+m
+java:S3655ô"PCall "Optional#isPresent()" or "!Optional#isEmpty()" before accessing the value.(ÈªT8Îã÷Ùú1
+W
+java:S3516á
+"9Refactor this method to not always return the same value.(Ğµ÷Ú8Ïã÷Ùú1
+v	java:S115A"ZRename this constant name to match the regular expression '^[A-Z][A-Z0-9]*(_[A-Z0-9]+)*$'.(®åÖ8›´÷Ùú1
+S
+java:S1172R"1Remove this unused method parameter "methodName".(½ĞôÂúÿÿÿÿ8âã÷Ùú1
+T
+java:S1135R"2Complete the task associated to this TODO comment.(½ĞôÂúÿÿÿÿ8ãã÷Ùú1
+J	java:S108T")Either remove or fill this block of code.(âƒ“…ûÿÿÿÿ8ãã÷Ùú1
+B
+java:S1168¤"$Return an empty map instead of null.(¥¹ï8íã÷Ùú1
+p
+java:S3776£"RRefactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.(­°¶8üã÷Ùú1
+p
+java:S3776§"RRefactor this method to reduce its Cognitive Complexity from 23 to the 15 allowed.(¾ôê8Êå÷Ùú1
+p
+java:S3776ü"RRefactor this method to reduce its Cognitive Complexity from 19 to the 15 allowed.(ñ÷8Ôå÷Ùú1
+p
+java:S3776ı"RRefactor this method to reduce its Cognitive Complexity from 25 to the 15 allowed.(ÏíÆï8êå÷Ùú1
+P
+java:S1135ƒ"2Complete the task associated to this TODO comment.(Ø¦‘ƒ8ïå÷Ùú1
+p
+java:S3776³"RRefactor this method to reduce its Cognitive Complexity from 25 to the 15 allowed.(”Ÿª8“æ÷Ùú1
+P
+java:S1135º"2Complete the task associated to this TODO comment.(Ø¦‘ƒ8›æ÷Ùú1
+U
+java:S1135™"2Complete the task associated to this TODO comment.(ºÖñ‰úÿÿÿÿ8Úæ÷Ùú1
+P
+java:S1135Ö"2Complete the task associated to this TODO comment.(è±ãÍ8íæ÷Ùú1
+u
+java:S3776Œ	"RRefactor this method to reduce its Cognitive Complexity from 18 to the 15 allowed.(ÀŠ…Šúÿÿÿÿ8üæ÷Ùú1
+p
+java:S3776ó	"RRefactor this method to reduce its Cognitive Complexity from 16 to the 15 allowed.(´ÖÕ¥8—ç÷Ùú1
+U
+java:S1135ò	"2Complete the task associated to this TODO comment.(ºÖñ‰úÿÿÿÿ8˜ç÷Ùú1
+U
+java:S1135ª"2Complete the task associated to this TODO comment.(ºÖñ‰úÿÿÿÿ8Ëç÷Ùú1
+U
+java:S1135É"2Complete the task associated to this TODO comment.(ºÖñ‰úÿÿÿÿ8Õç÷Ùú1
+ã
+java:S6541ü"ÄA "Brain Method" was detected. Refactor it to reduce at least one of the following metrics: LOC from 73 to 64, Complexity from 20 to 14, Nesting Level from 3 to 2, Number of Variables from 7 to 6.(ñ÷8íç÷Ùú1

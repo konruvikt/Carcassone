@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="300.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.konruvikt.carcassone.ModalController">
+   <children>
+      <Text layoutX="14.0" layoutY="57.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Number of players:">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Text>
+      <Label fx:id="numberLabel" alignment="CENTER" contentDisplay="TOP" layoutX="165.0" layoutY="36.0" prefHeight="27.0" prefWidth="29.0" text="2" textAlignment="RIGHT">
+         <font>
+            <Font size="18.0" />
+         </font>
+      </Label>
+      <Button fx:id="plusButton" layoutX="205.0" layoutY="35.0" mnemonicParsing="false" onAction="#plusClick" prefHeight="30.0" prefWidth="30.0" text="+">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="minusButton" disable="true" layoutX="243.0" layoutY="35.0" mnemonicParsing="false" onAction="#minusClick" prefHeight="30.0" prefWidth="30.0" text="-">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Button>
+      <GridPane fx:id="gridPane" alignment="CENTER" layoutX="26.0" layoutY="104.0" prefHeight="173.0" prefWidth="247.0">
+        <columnConstraints>
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+          <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        </columnConstraints>
+        <rowConstraints>
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+          <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        </rowConstraints>
+         <children>
+            <VBox prefHeight="200.0" prefWidth="100.0">
+               <children>
+                  <Label contentDisplay="CENTER" prefHeight="22.0" prefWidth="124.0" text="Player 1" />
+                  <HBox prefHeight="33.0" prefWidth="106.0">
+                     <children>
+                        <ImageView fx:id="player1Img" fitHeight="36.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" />
+                        <Button fx:id="changeButton1" mnemonicParsing="false" onAction="#change1" prefHeight="36.0" prefWidth="36.0" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" GridPane.columnIndex="1">
+               <children>
+                  <Label contentDisplay="CENTER" prefHeight="22.0" prefWidth="124.0" text="Player 2" />
+                  <HBox prefHeight="33.0" prefWidth="106.0">
+                     <children>
+                        <ImageView fx:id="player2Img" fitHeight="36.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" />
+                        <Button fx:id="changeButton2" mnemonicParsing="false" onAction="#change2" prefHeight="36.0" prefWidth="36.0" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" GridPane.rowIndex="1">
+               <children>
+                  <Label contentDisplay="CENTER" prefHeight="22.0" prefWidth="124.0" text="Player 3" />
+                  <HBox prefHeight="33.0" prefWidth="106.0">
+                     <children>
+                        <ImageView fx:id="player3Img" fitHeight="36.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" />
+                        <Button fx:id="changeButton3" mnemonicParsing="false" onAction="#change3" prefHeight="36.0" prefWidth="36.0" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" GridPane.columnIndex="1" GridPane.rowIndex="1">
+               <children>
+                  <Label contentDisplay="CENTER" prefHeight="22.0" prefWidth="124.0" text="Player 4" />
+                  <HBox prefHeight="33.0" prefWidth="106.0">
+                     <children>
+                        <ImageView fx:id="player4Img" fitHeight="36.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" />
+                        <Button fx:id="changeButton4" mnemonicParsing="false" onAction="#change4" prefHeight="36.0" prefWidth="36.0" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox prefHeight="200.0" prefWidth="100.0" GridPane.rowIndex="2">
+               <children>
+                  <Label contentDisplay="CENTER" prefHeight="22.0" prefWidth="124.0" text="Player 5" />
+                  <HBox prefHeight="33.0" prefWidth="106.0">
+                     <children>
+                        <ImageView fx:id="player5Img" fitHeight="36.0" fitWidth="36.0" pickOnBounds="true" preserveRatio="true" />
+                        <Button fx:id="changeButton5" mnemonicParsing="false" onAction="#change5" prefHeight="36.0" prefWidth="36.0" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <AnchorPane prefHeight="200.0" prefWidth="200.0" GridPane.columnIndex="1" GridPane.rowIndex="2">
+               <children>
+                  <Button fx:id="okButton" layoutX="32.0" layoutY="2.0" mnemonicParsing="false" onAction="#okClick" prefHeight="30.0" prefWidth="80.0" text="Ok" AnchorPane.bottomAnchor="0.0" AnchorPane.rightAnchor="0.0">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Button>
+               </children>
+            </AnchorPane>
+         </children>
+      </GridPane>
+   </children>
+</AnchorPane>

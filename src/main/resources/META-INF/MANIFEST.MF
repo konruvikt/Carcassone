@@ -1,0 +1,27 @@
+Manifest-Version: 1.0
+Main-Class: com.konruvikt.carcassone.Launcher
+Class-Path: spring-jcl-6.0.18.jar tomcat-embed-el-10.1.19.jar jaxb-runti
+ me-4.0.5.jar classmate-1.5.1.jar slf4j-api-2.0.12.jar jakarta.persisten
+ ce-api-3.1.0.jar spring-tx-6.0.18.jar txw2-4.0.5.jar lombok-1.18.30.jar
+  logback-classic-1.4.14.jar spring-data-jpa-3.1.10.jar jul-to-slf4j-2.0
+ .12.jar jakarta.transaction-api-2.0.1.jar spring-boot-3.1.10.jar spring
+ -context-6.0.18.jar spring-boot-starter-data-jpa-3.1.10.jar spring-bean
+ s-6.0.18.jar hibernate-commons-annotations-6.0.6.Final.jar angus-activa
+ tion-2.0.2.jar spring-data-commons-3.1.10.jar spring-jdbc-6.0.18.jar sp
+ ring-expression-6.0.18.jar log4j-to-slf4j-2.20.0.jar spring-boot-starte
+ r-3.1.10.jar snakeyaml-1.33.jar spring-boot-starter-validation-3.1.10.j
+ ar commons-lang3-3.14.0.jar spring-orm-6.0.18.jar javafx-fxml-17.0.6.ja
+ r jakarta.validation-api-3.0.2.jar spring-boot-starter-logging-3.1.10.j
+ ar istack-commons-runtime-4.1.2.jar spring-aop-6.0.18.jar HikariCP-5.0.
+ 1.jar javafx-controls-17.0.6-win.jar jboss-logging-3.5.3.Final.jar aspe
+ ctjweaver-1.9.21.jar spring-boot-starter-jdbc-3.1.10.jar hibernate-core
+ -6.2.22.Final.jar jaxb-core-4.0.5.jar javafx-graphics-17.0.6-win.jar ja
+ karta.inject-api-2.0.1.jar antlr4-runtime-4.10.1.jar jakarta.xml.bind-a
+ pi-4.0.2.jar byte-buddy-1.14.12.jar javafx-graphics-17.0.6.jar javafx-f
+ xml-17.0.6-win.jar logback-core-1.4.14.jar javafx-base-17.0.6.jar javaf
+ x-base-17.0.6-win.jar log4j-api-2.20.0.jar hibernate-validator-8.0.1.Fi
+ nal.jar jakarta.annotation-api-2.1.1.jar jakarta.activation-api-2.1.3.j
+ ar jandex-3.0.5.jar spring-boot-autoconfigure-3.1.10.jar spring-boot-st
+ arter-aop-3.1.10.jar spring-aspects-6.0.18.jar javafx-controls-17.0.6.j
+ ar spring-core-6.0.18.jar
+
